@@ -1,5 +1,5 @@
-#HOME:
-##Welcome to the Patate wiki!
+# HOME:
+## Welcome to the Patate wiki!
 This project is a machine learning project created by the association 42AI.
 The goal of this project is to create a self-driving radio controlled car (without the radio controlled!) able to drive on racing tracks.
 
